@@ -1,0 +1,13 @@
+'''arr=list(map(int,input("enter numbers:").split()))
+maxi=max(arr)
+for i in range(1,maxi+1):
+  if i not in arr:
+    print("missing number:",i)'''
+
+
+
+'''arr=list(map(int,input("enter numbers:").split()))
+n=int(input("enter total number count:"))
+e_sum=n*(n+1)//2
+o_sum=sum(arr)
+print("missing number:",e_sum-o_sum)'''
